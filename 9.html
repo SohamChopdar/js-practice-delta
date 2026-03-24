@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>JS Practice - Delta</title>
+
+<style>
+body{font-family:Arial;background:#f5f6fa;padding:20px}
+.box{background:white;padding:15px;margin:10px 0;border-radius:8px}
+button{margin-top:10px;padding:6px 12px;cursor:pointer}
+</style>
+
+</head>
+<body>
+
+<h1>JS Practice - Delta</h1>
+
+<div class="box">
+<h3>1. Scope Demo</h3>
+<button onclick="q1()">Run</button>
+<p id="q1"></p>
+</div>
+
+<div class="box">
+<h3>2. Second Fruit</h3>
+<button onclick="q2()">Run</button>
+<p id="q2"></p>
+</div>
+
+<div class="box">
+<h3>3. Push & Pop</h3>
+<button onclick="q3()">Run</button>
+<p id="q3"></p>
+</div>
+
+<div class="box">
+<h3>4. Square Array</h3>
+<button onclick="q4()">Run</button>
+<p id="q4"></p>
+</div>
+
+<div class="box">
+<h3>5. Odd Numbers</h3>
+<button onclick="q5()">Run</button>
+<p id="q5"></p>
+</div>
+
+<div class="box">
+<h3>6. Person Greeting</h3>
+<button onclick="q6()">Run</button>
+<p id="q6"></p>
+</div>
+
+<div class="box">
+<h3>7. Rectangle Area</h3>
+<button onclick="q7()">Run</button>
+<p id="q7"></p>
+</div>
+
+<div class="box">
+<h3>8. Object Keys</h3>
+<button onclick="q8()">Run</button>
+<p id="q8"></p>
+</div>
+
+<div class="box">
+<h3>9. Merge Objects</h3>
+<button onclick="q9()">Run</button>
+<p id="q9"></p>
+</div>
+
+<div class="box">
+<h3>10. Sum using Reduce</h3>
+<button onclick="q10()">Run</button>
+<p id="q10"></p>
+</div>
+
+<script>
+
+// 1
+function q1(){
+var a=10;
+let b=20;
+const c=30;
+document.getElementById("q1").innerText=`var=${a}, let=${b}, const=${c}`;
+}
+
+// 2
+function q2(){
+let fruits=["Apple","Banana","Mango","Orange","Grapes"];
+document.getElementById("q2").innerText=fruits[1];
+}
+
+// 3
+function q3(){
+let arr=[1,2,3];
+arr.push(4);
+arr.pop();
+document.getElementById("q3").innerText=arr;
+}
+
+// 4
+function q4(){
+let arr=[1,2,3,4];
+document.getElementById("q4").innerText=arr.map(n=>n*n);
+}
+
+// 5
+function q5(){
+let arr=[1,2,3,4,5,6];
+document.getElementById("q5").innerText=arr.filter(n=>n%2!==0);
+}
+
+// 6
+function q6(){
+let person={name:"Soham",age:22,occupation:"Student"};
+document.getElementById("q6").innerText=
+`Hello, my name is ${person.name}`;
+}
+
+// 7
+function q7(){
+let obj={width:5,height:10};
+document.getElementById("q7").innerText=obj.width*obj.height;
+}
+
+// 8
+function q8(){
+let obj={a:1,b:2,c:3};
+document.getElementById("q8").innerText=Object.keys(obj);
+}
+
+// 9
+function q9(){
+let o1={a:1};
+let o2={b:2};
+document.getElementById("q9").innerText=
+JSON.stringify(Object.assign({},o1,o2));
+}
+
+// 10
+function q10(){
+let arr=[1,2,3,4];
+document.getElementById("q10").innerText=
+arr.reduce((a,b)=>a+b,0);
+}
+
+</script>
+
+</body>
+</html>
